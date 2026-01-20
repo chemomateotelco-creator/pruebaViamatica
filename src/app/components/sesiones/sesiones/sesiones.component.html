@@ -1,0 +1,17 @@
+<h3>Sesiones</h3>
+<div class="row">
+  <div class="col-4" *ngFor="let sesion of sesiones">
+    <div class="card" style="width: 18rem">
+      <div class="card-body">
+        <h5 class="card-title card-header">Sesiones recientes</h5>
+        <h6 class="mb-2 mt-3 text-muted">Usuario:{{ sesion.userName }}</h6>
+        <p class="card-text">
+          Fecha Inicio: {{ sesion.fechaIngreso.substring(0, 10) }}
+        </p>
+        <p class="card-text">
+          Fecha Cierre:{{ sesion.fechaCierre.substring(0, 10) }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

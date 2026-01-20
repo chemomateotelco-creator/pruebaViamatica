@@ -1,0 +1,29 @@
+<div class="container d-flex align-items-center justify-content-center">
+  <div class="row">
+    <h3>Asignar Opciones</h3>
+    <div class="col mt-3">
+      <p><b>Nombre: </b> {{ rol.nombre }}</p>
+      <p><b>Descripcion: </b> {{ rol.descripcion }}</p>
+    </div>
+    <div class="col">
+      <ul>
+        <li *ngFor="let opcion of opcionescheck">
+          <input
+            type="checkbox"
+            [checked]="opcion.selected"
+            (change)="onToggle(opcion, $event)"
+            [id]="opcion.id"
+          />
+          {{ opcion.nombre }}
+        </li>
+      </ul>
+    </div>
+
+    <input
+      type="button"
+      value="Grabar"
+      class="btn btn-success"
+      (click)="guardar()"
+    />
+  </div>
+</div>

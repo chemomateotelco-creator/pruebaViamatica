@@ -1,0 +1,40 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-8">
+      <h3>Roles</h3>
+    </div>
+    <div class="col-4">
+      <button class="btn btn-success w-30" (click)="crearRol()">
+        Crear Rol
+      </button>
+    </div>
+  </div>
+
+  <table class="table table-striped mt-4">
+    <thead>
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">Nombre</th>
+        <th scope="col">Descripcion</th>
+        <th scope="col">Accion</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let rol of roles">
+        <td>{{ rol.id }}</td>
+        <td>{{ rol.nombre }}</td>
+        <td>{{ rol.descripcion }}</td>
+        <td>
+          <a
+            class="btn btn-info mx-3"
+            [routerLink]="['/home/roldetail/', rol.id]"
+            routerLinkActive="router-link-active"
+          >
+            Editar</a
+          >
+          <a class="btn btn-danger" (click)="eliminarRol(rol.id)"> Eliminar</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

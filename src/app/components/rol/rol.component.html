@@ -1,0 +1,55 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-8">
+      <h3>Crear Rol</h3>
+      <form [formGroup]="roldetalle" (ngSubmit)="crearRol()">
+        <div class="form-group">
+          <input
+            type="hidden"
+            id="id"
+            formControlName="id"
+            class="form-control"
+            readonly
+          />
+          <input
+            type="hidden"
+            id="estado"
+            formControlName="estado"
+            class="form-control"
+            readonly
+          />
+        </div>
+
+        <div class="form-group mt-3">
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            formControlName="nombre"
+            class="form-control"
+          />
+        </div>
+
+        <div class="form-group mt-3">
+          <label for="nombre">Descripcion</label>
+          <input
+            type="text"
+            id="descripcion"
+            formControlName="descripcion"
+            class="form-control"
+          />
+        </div>
+
+        <div
+          class="form-group d-flex align-items-center justify-content-center"
+        >
+          <input
+            type="submit"
+            value="Grabar"
+            class="btn btn-primary w-50 mt-3"
+          />
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
